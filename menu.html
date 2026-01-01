@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ēdienkarte – Bistro Abrakadabra</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Arial", sans-serif;
+      background: #f7f3ed;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px 20px 10px;
+    }
+
+    header img {
+      max-width: 220px;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 20px 0 40px;
+      letter-spacing: 2px;
+    }
+
+    .menu {
+      max-width: 900px;
+      margin: auto;
+      background: rgba(255,255,255,0.7);
+      border-radius: 20px;
+      padding: 40px 30px;
+    }
+
+    .category {
+      margin-bottom: 40px;
+    }
+
+    .category h2 {
+      border-bottom: 2px solid #333;
+      display: inline-block;
+      padding-bottom: 6px;
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+    }
+
+    .item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      gap: 20px;
+    }
+
+    .item-name {
+      font-weight: bold;
+    }
+
+    .item-desc {
+      font-size: 14px;
+      opacity: 0.8;
+      margin-top: 4px;
+    }
+
+    .price {
+      white-space: nowrap;
+      font-weight: bold;
+    }
+
+    .back {
+      display: block;
+      width: fit-content;
+      margin: 40px auto 20px;
+      padding: 10px 22px;
+      background: #333;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 14px;
+      opacity: 0.7;
+      padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .price {
+        margin-top: 4px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png" alt="Bistro Abrakadabra logo">
+</header>
+
+<h1>ĒDIENKARTE</h1>
+
+<div class="menu">
+
+  <!-- BROKASTIS -->
+  <div class="category">
+    <h2>Brokastis</h2>
+
+    <div class="item">
+      <div>
+        <div class="item-name">Omlete ar sieru</div>
+        <div class="item-desc">Olas, siers, sviests</div>
+      </div>
+      <div class="price">5.50 €</div>
+    </div>
+
+    <div class="item">
+      <div>
+        <div class="item-name">Auzu putra ar ogām</div>
+        <div class="item-desc">Auzu pārslas, piens, sezonas ogas</div>
+      </div>
+      <div class="price">4.80 €</div>
+    </div>
+  </div>
+
+  <!-- PAMATĒDIENI -->
+  <div class="category">
+    <h2>Pamatēdieni</h2>
+
+    <div class="item">
+      <div>
+        <div class="item-name">Vistas fileja ar kartupeļiem</div>
+        <div class="item-desc">Grilēta vista, krāsnī cepti kartupeļi, mērce</div>
+      </div>
+      <div class="price">8.90 €</div>
+    </div>
+
+    <div class="item">
+      <div>
+        <div class="item-name">Pasta Carbonara</div>
+        <div class="item-desc">Pasta, bekons, krējuma–siera mērce</div>
+      </div>
+      <div class="price">7.80 €</div>
+    </div>
+  </div>
+
+  <!-- DZĒRIENI -->
+  <div class="category">
+    <h2>Dzērieni</h2>
+
+    <div class="item">
+      <div class="item-name">Kafija</div>
+      <div class="price">2.20 €</div>
+    </div>
+
+    <div class="item">
+      <div class="item-name">Tēja</div>
+      <div class="price">2.00 €</div>
+    </div>
+
+    <div class="item">
+      <div class="item-name">Mājas limonāde</div>
+      <div class="price">3.50 €</div>
+    </div>
+  </div>
+
+</div>
+
+<a href="index.html" class="back">Atpakaļ uz sākumu</a>
+
+<footer>© 2025 Bistro Abrakadabra</footer>
+
+</body>
+</html>

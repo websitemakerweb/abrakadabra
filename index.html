@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bistro Abrakadabra</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7f3ed;
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      margin-top: 30px;
+    }
+
+    header img {
+      max-width: 260px;
+    }
+
+    section { padding: 40px 20px; }
+
+    .images {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: nowrap;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .images img {
+      width: 100%;
+      max-width: 280px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 14px;
+    }
+
+    .info-box {
+      max-width: 1000px;
+      margin: auto;
+      background: rgba(255,255,255,0.65);
+      padding: 35px;
+      border-radius: 18px;
+    }
+
+    .map iframe {
+      width: 100%;
+      max-width: 1100px;
+      height: 420px;
+      border: none;
+      border-radius: 18px;
+    }
+
+    footer {
+      padding: 30px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 900px) {
+      .images { flex-wrap: wrap; }
+      header img { max-width: 200px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="https://imageproxy.wolt.com/assets/6732639ad4c3e5135fc93f17" alt="Bistro Abrakadabra logo">
+</header>
+
+<section>
+  <div class="images">
+    <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2" alt="Ēdiens">
+    <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" alt="Bistro">
+    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de" alt="Dzērieni">
+  </div>
+</section>
+
+<section>
+  <div class="info-box">
+    <h2>Ēdienkarte</h2>
+    <p>Skatiet mūsu aktuālo ēdienkarti:</p>
+    <a href="menu.html" style="display:inline-block;padding:10px 20px;background:#333;color:white;text-decoration:none;border-radius:5px;">
+      Skatīt ēdienkarti
+    </a>
+  </div>
+</section>
+
+<section>
+     <div class="info-box">
+         <h2>Pasūti tagad!</h2>
+          <div class="buttons">
+             <a href="https://wolt.com/lv/lva/valmiera/restaurant/bistro-abrakadabra?utm_source=googlemapreserved&utm_campaign=bistro-abrakadabra&utm_content=64354e866bd50c203c689da7&rwg_token=ACgRB3euGwG6pk1CNNkCX3BsH8Z439QyY5UCE5LuUgB1iZCCYQrxRMHifOfSOLGux6SzE_vSU5HgPAvrfgVcvL7iSof4g4aXZw%3D%3D" target="_blank" title="Bolt Food">
+                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShzbneY69A9TWd5vDRhOl_6XYoXywkUJAljA&s" alt="Bolt Food" style="width: 150px;"> 
+                </a> 
+            </div> 
+        </div>
+     </section>
+
+<section>
+  <div class="info-box">
+    <h2>Darba laiks</h2>
+    <p>Pirmdiena – Svētdiena: 11:00 – 21:00</p>
+  </div>
+</section>
+
+<section class="map">
+  <h2>Kur mūs atrast</h2>
+  <iframe src="https://www.google.com/maps?q=Dārza%20iela%2011%20Valmiera&output=embed"></iframe>
+</section>
+
+<section>
+  <div class="info-box">
+    <h2>Sazināties ar mums</h2>
+    <p>📍 Dārza iela 11-1, Valmiera, LV-4201</p>
+    <p>📞 <a href="tel:+37120000000">+371 20 000 000</a></p>
+    <p>✉️ abrakadabra@gmail.com</p>
+  </div>
+</section>
+
+<footer>© 2025 Bistro Abrakadabra</footer>
+
+</body>
+</html>
